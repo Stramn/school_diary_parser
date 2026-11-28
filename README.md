@@ -5,7 +5,7 @@ Parser for schools.by. Collects grades of one student, stores them in JSON file 
 
 ### Prerequisites
 
-- Python 3.8 or higher
+- Python 3.9 or higher
 
 ### Setup
 
